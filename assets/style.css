@@ -105,3 +105,9 @@ footer img{height:38px;width:auto}
 }
 @media(max-width:420px){.stats{grid-template-columns:1fr}.hero h1{font-size:2.05rem}}
 @media(prefers-reduced-motion:reduce){.hero::before,.hero h1,.hero .lead,.hero .actions,.hero .kicker{animation:none}}
+.more{font-weight:800;color:#2563eb;text-decoration:none}.more:hover{text-decoration:underline}
+.more::after{content:" →"}
+ul.check{list-style:none;padding:0;display:grid;gap:12px;max-width:78ch}
+ul.check li{padding-left:30px;position:relative}
+ul.check li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:12px;border-radius:3px;background:#2563eb}
+.pricebox{font-family:"Space Grotesk",sans-serif;font-size:clamp(1.4rem,3.4vw,2rem);font-weight:700;color:#1d4ed8}
