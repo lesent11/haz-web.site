@@ -239,3 +239,42 @@ th{background:#eff6ff;color:#1e40af}
  .cta-band{padding:40px 22px}
 }
 @media(prefers-reduced-motion:reduce){.hero::after{animation:none}.btn::after{display:none}.cards .card.reveal{transition-delay:0s}}
+
+/* === Ligne d’affaires OneRate + Emploi premium (21 déc. 2026) === */
+.powered-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 0;color:var(--muted);font-weight:700;font-size:.92rem}
+.onerate-powered{display:inline-flex;align-items:center;padding:6px 12px 6px 7px;border:1px solid #bfdbfe;border-radius:14px;background:#fff;box-shadow:0 8px 22px rgba(10,16,36,.08);transition:transform .2s,box-shadow .2s,border-color .2s}
+.onerate-powered:hover{transform:translateY(-2px);border-color:#60a5fa;box-shadow:0 14px 30px rgba(37,99,235,.18)}
+.onerate-powered svg{display:block;width:132px;height:auto}
+.phone-card{background:linear-gradient(145deg,#050812,#0a1a3a 62%,#0c2d5c);color:#eef3ff;border-color:rgba(96,165,250,.45)}
+.phone-card p{color:#c7d2e8}.phone-card .num{background:rgba(96,165,250,.16);box-shadow:inset 0 0 0 1px rgba(147,197,253,.45);color:#93c5fd}
+.phone-card .more{color:#7dd3fc}.phone-card .powered-row{color:#c7d2e8}
+.phone-band{position:relative;overflow:hidden;border-radius:28px;padding:clamp(30px,5vw,52px);background:linear-gradient(130deg,#050812,#0a1a3a 58%,#0c2d5c);color:#eef3ff;box-shadow:0 26px 56px rgba(10,16,36,.24)}
+.phone-band::after{content:"";position:absolute;width:420px;height:420px;right:-150px;top:-210px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.34),transparent 65%);pointer-events:none}
+.phone-band>*{position:relative;z-index:1}.phone-band h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:0 0 14px;max-width:24ch}.phone-band p{color:#c7d2e8;max-width:68ch}
+.phone-band .price-big{font-family:"Space Grotesk",sans-serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;color:#fff;line-height:1;margin:22px 0 6px}
+.phone-band .powered-row{color:#c7d2e8}.phone-band .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.job-jump{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.job-jump a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:800;text-decoration:none;box-shadow:0 10px 26px rgba(10,16,36,.07);transition:transform .2s,border-color .2s}
+.job-jump a:hover{transform:translateY(-2px);border-color:#60a5fa}
+.job-panel{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(26px,4.5vw,48px);box-shadow:0 22px 50px rgba(10,16,36,.08)}
+.job-panel.dark{background:linear-gradient(150deg,#050812,#0a1a3a 65%,#0c2d5c);color:#eef3ff;border-color:rgba(96,165,250,.4)}
+.job-panel.dark p,.job-panel.dark li{color:#c7d2e8}.job-panel.dark h2,.job-panel.dark h3{color:#fff}
+.job-head{display:flex;justify-content:space-between;align-items:flex-start;gap:22px;flex-wrap:wrap;margin-bottom:26px}
+.job-head h2{font-size:clamp(1.9rem,4.2vw,2.9rem);margin:8px 0 0;max-width:20ch}
+.job-badge{display:inline-block;padding:7px 13px;border-radius:999px;background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.dark .job-badge{background:rgba(96,165,250,.15);border-color:rgba(147,197,253,.45);color:#93c5fd}
+.pill-row{display:flex;gap:9px;flex-wrap:wrap}
+.pill{padding:8px 14px;border-radius:999px;background:#f2f6ff;border:1px solid var(--line);font-weight:700;font-size:.9rem}
+.dark .pill{background:rgba(255,255,255,.07);border-color:rgba(147,197,253,.35);color:#eef3ff}
+.job-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,44px);align-items:start}
+.earn-card{border:1px solid #bfdbfe;border-radius:22px;overflow:hidden;background:#f8faff}
+.earn-card h3{margin:0;padding:20px 22px;background:linear-gradient(120deg,#1d4ed8,#0ea5e9);color:#fff;font-size:1.15rem}
+.earn-row{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:17px 22px;border-bottom:1px solid var(--line);background:#fff}
+.earn-row:last-child{border-bottom:0}.earn-row span{color:var(--muted);font-weight:600}
+.earn-amount{font-family:"Space Grotesk",sans-serif;font-size:1.28rem;font-weight:700;color:#1d4ed8;white-space:nowrap;text-align:right}
+.earn-combo{margin:0;padding:19px 22px;background:#eff6ff;color:#1e3a8a;font-weight:700}
+.earn-combo strong{font-family:"Space Grotesk",sans-serif;font-size:1.35rem;color:#1d4ed8}
+.job-note{font-size:.94rem;color:var(--muted);margin-top:16px}
+.dark .job-note{color:#aebbd6}
+@media(max-width:860px){.job-grid{grid-template-columns:minmax(0,1fr)}.earn-row{align-items:flex-start;flex-direction:column;gap:4px}.earn-amount{text-align:left}}
+
