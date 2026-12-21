@@ -1,21 +1,62 @@
 <!DOCTYPE html>
-<html lang="fr-CA"><head><meta charset="utf-8">
-<title>HazWeb — Sites web premium pour petites entreprises, partout au Canada</title>
-<meta name="description" content="HazWeb crée des sites web premium à prix abordable pour petites entreprises et restaurants : commande directe sans commission, en français, anglais et espagnol. 749 $ ou 89 $/mois.">
-<link rel="canonical" href="https://haz-web.site/fr/">
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HazWeb — Premium websites for small businesses | Sites web premium pour petites entreprises</title>
+<meta name="description" content="HazWeb builds premium, affordable websites for small businesses and restaurants in Canada and the United States: direct ordering with zero commission, in English, French and Spanish.">
+<link rel="canonical" href="https://haz-web.site/">
+<link rel="alternate" hreflang="fr-CA" href="https://haz-web.site/ca/fr/">
+<link rel="alternate" hreflang="en-CA" href="https://haz-web.site/ca/en/">
+<link rel="alternate" hreflang="es-CA" href="https://haz-web.site/ca/es/">
+<link rel="alternate" hreflang="en-US" href="https://haz-web.site/us/en/">
+<link rel="alternate" hreflang="es-US" href="https://haz-web.site/us/es/">
+<link rel="alternate" hreflang="fr-US" href="https://haz-web.site/us/fr/">
+<link rel="alternate" hreflang="x-default" href="https://haz-web.site/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="HazWeb">
-<meta property="og:title" content="HazWeb — Sites web premium pour petites entreprises">
-<meta property="og:description" content="Site premium dès 749 $ en un versement ou 89 $/mois × 12. Commande directe, rendez-vous en ligne, boutique. Français, anglais, espagnol.">
+<meta property="og:title" content="HazWeb — Premium websites for small businesses">
+<meta property="og:description" content="Premium website, direct ordering with zero commission, online booking and shop. English, French, Spanish.">
 <meta property="og:url" content="https://haz-web.site/">
-<meta property="og:image" content="https://haz-web.site/assets/og-image.png"><meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="HazWeb — sites web premium pour petites entreprises">
-<meta property="og:locale" content="fr_CA">
+<meta property="og:image" content="https://haz-web.site/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="HazWeb — Sites web premium pour petites entreprises">
-<meta name="twitter:description" content="Site premium dès 749 $ en un versement ou 89 $/mois × 12. Commande directe, rendez-vous en ligne, boutique.">
-<meta name="twitter:image" content="https://haz-web.site/assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="icon" type="image/png" href="/assets/favicon.png">
-<meta http-equiv="refresh" content="0; url=/fr/">
-<script>window.location.replace('/fr/');</script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://haz-web.site/#organization", "name": "HazWeb", "url": "https://haz-web.site/", "email": "samuel@haz-web.site", "telephone": "+1-514-775-0807", "founder": {"@type": "Person", "@id": "https://haz-web.site/fr/a-propos/#samuel-carbonneau", "name": "Samuel Carbonneau", "image": "https://haz-web.site/assets/samuel-carbonneau-hazweb.svg"}, "areaServed": "CA", "address": {"@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA"}, "availableLanguage": ["fr", "en", "es"], "sameAs": ["https://www.linkedin.com/company/hazweb-quebec", "https://haz-web.site/"]}, {"@type": "Person", "@id": "https://haz-web.site/fr/a-propos/#samuel-carbonneau", "name": "Samuel Carbonneau", "image": "https://haz-web.site/assets/samuel-carbonneau-hazweb.svg", "jobTitle": "Fondateur", "description": "Samuel Carbonneau est le fondateur de Prospection SC et de HazWeb, à Montréal.", "worksFor": [{"@type": "Organization", "@id": "https://prospectionsc.com/#organization", "name": "Prospection SC", "url": "https://prospectionsc.com/"}, {"@type": "Organization", "@id": "https://haz-web.site/#organization", "name": "HazWeb", "url": "https://haz-web.site/"}], "sameAs": ["https://www.linkedin.com/in/samuelcarbonneau7", "https://connectively.us/p/samuel-carbonneau", "https://www.linkedin.com/company/prospection-sc", "https://www.linkedin.com/company/hazweb-quebec", "https://prospectionsc.com/", "https://haz-web.site/"], "knowsLanguage": ["fr", "en", "es"], "address": {"@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA"}}]}</script></head>
-<body><p><a href="/fr/">HazWeb — Français</a> · <a href="/en/">English</a> · <a href="/es/">Español</a></p></body></html>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#070b16;color:#f2f5fb;font-family:Inter,system-ui,sans-serif;text-align:center;padding:1.5rem}img{width:150px;margin-bottom:1rem}a{color:#38bdf8}.links a{margin:0 .6rem;font-weight:700;text-decoration:none}</style>
+<script>
+(function(){
+  function lang(){var l=(navigator.language||'en').slice(0,2).toLowerCase();
+    return ['fr','en','es'].indexOf(l)>-1?l:'en';}
+  function go(country){
+    var l=lang();
+    try{localStorage.setItem('hazweb-country',country);}catch(e){}
+    window.location.replace('/'+country+'/'+l+'/');
+  }
+  // 1) preference sauvegardee
+  try{var saved=localStorage.getItem('hazweb-country');
+    if(saved==='ca'||saved==='us'){go(saved);return;}}catch(e){}
+  // 2) fuseau horaire (rapide, sans reseau) comme repli
+  function tzCountry(){
+    try{var tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+      var ca=['Toronto','Montreal','Vancouver','Winnipeg','Halifax','Edmonton','Calgary','Ottawa','Quebec','Regina','St_Johns','Whitehorse','Yellowknife','Iqaluit','Moncton','Fredericton','Charlottetown','Victoria','Kelowna','Saskatoon','Thunder_Bay','Sudbury','Kingston','London','Windsor','Hamilton','Kitchener','Guelph','Barrie','Oshawa','Sherbrooke','Trois-Rivieres','Saguenay','Levis','Gatineau','Laval','Longueuil','Mississauga','Brampton','Markham','Vaughan','Richmond_Hill','Burlington','Oakville','Milton','Ajax','Pickering','Whitby','Newmarket','Aurora','Waterloo','Cambridge','Brantford','Peterborough','Belleville','Cornwall','Brockville','North_Bay','Timmins','Sault_Ste_Marie','Kenora','Dryden','Fort_Frances','Atikokan','Nipigon','Rainy_River','Rankin_Inlet','Resolute','Coral_Harbour','Pangnirtung','Blanc-Sablon','Goose_Bay','Labrador','Inuvik','Dawson','Creston','Dawson_Creek','Fort_Nelson','Fort_St_John','Prince_George','Terrace','Kitimat','Smithers','Prince_Rupert','Port_Hardy','Campbell_River','Nanaimo','Courtenay','Powell_River','Squamish','Whistler','Penticton','Vernon','Kamloops','Salmon_Arm','Revelstoke','Cranbrook','Nelson','Trail','Castlegar','Grand_Forks','Osoyoos','Hope','Chilliwack','Abbotsford','Langley','Surrey','Burnaby','Richmond','Coquitlam','New_Westminster','North_Vancouver','West_Vancouver','Delta','Maple_Ridge','Port_Coquitlam','Port_Moody','White_Rock','Mission','Squamish','Pemberton','Gibsons','Sechelt','Tofino','Ucluelet','Port_Alberni','Parksville','Qualicum','Duncan','Ladysmith','Chemainus','Lake_Cowichan','Sooke','Sidney','Colwood','Langford','View_Royal','Esquimalt','Oak_Bay','Saanich','Central_Saanich','North_Saanich','Metchosin','Highlands'];
+      for(var i=0;i<ca.length;i++){if(tz.indexOf(ca[i])>-1)return 'ca';}
+      if(tz.indexOf('America/')===0)return 'us';
+    }catch(e){}
+    return null;
+  }
+  // 3) geolocalisation IP (Cloudflare trace si proxifie, sinon ipapi), timeout court
+  var done=false;
+  function finish(c){if(done)return;done=true;go(c||tzCountry()||'ca');}
+  setTimeout(function(){finish(null);},1200);
+  fetch('/cdn-cgi/trace').then(function(r){return r.text();}).then(function(t){
+    var m=t.match(/loc=([A-Z]{2})/);
+    if(m)finish(m[1]==='CA'?'ca':(m[1]==='US'?'us':null));
+    else throw 0;
+  }).catch(function(){
+    fetch('https://ipapi.co/country/').then(function(r){return r.text();}).then(function(c){
+      c=(c||'').trim();finish(c==='CA'?'ca':(c==='US'?'us':null));
+    }).catch(function(){finish(null);});
+  });
+})();
+</script>
+</head>
+<body><main>
+<img src="/assets/hazweb-logo.png" alt="HazWeb">
+<p class="links"><a href="/ca/fr/">Canada — Français</a><a href="/ca/en/">Canada — English</a><a href="/us/en/">USA — English</a><a href="/us/es/">USA — Español</a></p>
+</main></body></html>
